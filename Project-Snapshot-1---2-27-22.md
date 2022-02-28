@@ -18,3 +18,6 @@
 ### MAJOR CONCERNS
 * Midterms 2/25/22 - 3/8/22 (major re-scheduling to happen after midterms finish) 
 * Larger projects for all classes
+## BLOCKERS FROM MOVING FORWARD
+* AWS server issues (if it continues to run, may run out of funding)
+* Need to study databases and how to link to web page with PHP
