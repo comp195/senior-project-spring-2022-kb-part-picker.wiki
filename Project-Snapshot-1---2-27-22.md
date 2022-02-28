@@ -5,7 +5,6 @@
 * Created a template web server with AWS Elastic Beanstalk
 
 ### FALLING BEHIND
-* Web server needs to be recreated from time to time, inconsistent shutdowns on AWS's end
 * Database has not yet been properly filled out or tested
 * Navbar doesn't lead to meaningful links
 
@@ -19,5 +18,5 @@
 * Midterms 2/25/22 - 3/8/22 (major re-scheduling to happen after midterms finish) 
 * Larger projects for all classes
 ### BLOCKERS FROM MOVING FORWARD
-* AWS server issues (if it continues to run, may run out of funding)
+* Web server needs to be recreated from time to time, inconsistent shutdowns on AWS's end and causing EC2 instance to run longer than intended
 * Need to study databases and how to link to web page with PHP
