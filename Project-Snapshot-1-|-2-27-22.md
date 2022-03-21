@@ -11,8 +11,9 @@
 ### TASKS TO COMPLETE BEFORE NEXT SNAPSHOT (3/20/22)
 * Troubleshoot AWS server issue
 * Create proper database for users and keyboard parts (no sounds yet)
-* Add to index page: Header, typing test, virtual keyboard, sign up/sign in button functionality
-* Create "Make List" page, only simple dropdowns no proper list creation functionality yet 
+<br> <i> Below are for the NEXT snapshot </i>
+* <strike>Add to index page: Header, typing test, virtual keyboard, sign up/sign in button functionality
+* <strike>Create "Make List" page, only simple dropdowns no proper list creation functionality yet
 
 ### MAJOR CONCERNS
 * Midterms 2/25/22 - 3/8/22 (major re-scheduling to happen after midterms finish) 
