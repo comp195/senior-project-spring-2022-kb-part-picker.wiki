@@ -14,3 +14,8 @@
 
 ### BLOCKERS FROM MOVING FORWARD
 * Projects from other classes, 7-page essay for GE...
+
+### NOTES FROM PREVIOUS SNAPSHOT
+* Gantt Chart did not need updating, planned well enough to account for midterms 
+* Snapshot 1 updated to reflect Gantt Chart planning
+* Typing Test + Virtual Keyboard will be completed for next snapshot, was originally planned for this snapshot
