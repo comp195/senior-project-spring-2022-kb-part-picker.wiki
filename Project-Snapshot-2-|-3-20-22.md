@@ -1,7 +1,7 @@
 ### TASKS COMPELTED
 * Header complete (kind of!)
 * "Make List" page created, not connected to application
-* Switched from AWS to Firebase, web application created <a href='https://kb-part-picker.web.app' target="_blank">here</a>.
+* Switched from AWS to Firebase, web application created <a href='https://kb-part-picker.web.app' target="_blank" rel="noopener noreferrer">here</a>.
 * User authentication completed with Firebase
 
 ### TASKS TO COMPLETE BEFORE NEXT SNAPSHOT (4/15/22)
