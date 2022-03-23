@@ -4,7 +4,7 @@
 * Switched from AWS to Firebase, web application created <a href='https://kb-part-picker.web.app' target="_blank" rel="noopener noreferrer">here</a>.
 * User authentication completed with Firebase
 
-### TASKS TO COMPLETE BEFORE NEXT SNAPSHOT (4/15/22)
+### TASKS TO COMPLETE BEFORE NEXT SNAPSHOT (4/03/22)
 * Add to index page: Header, typing test, virtual keyboard
 * Attach "Make List" to web application and allow users to add lists to User database
 * Create ERD for User and KeyboardParts database
