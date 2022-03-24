@@ -9,8 +9,9 @@
 * Attach "Make List" to web application and allow users to add lists to User database
 * Create ERD for User and KeyboardParts database
 * Attach KeyboardParts database to frontend
-* Collect keyboard data for KeyboardParts database
-* First round of testing and feedback
+<br/> <br/> <i>Below will be for the next snapshot, messed up due date for Snapshot 3</i>
+* <strike> Collect keyboard data for KeyboardParts database
+* <strike> First round of testing and feedback 
 
 ### BLOCKERS FROM MOVING FORWARD
 * Projects from other classes, 7-page essay for GE...
