@@ -6,7 +6,7 @@ Website for <a href='https://kb-part-picker.web.app' target="_blank" rel="noopen
 * More data has been scraped, PCB data and more put on hold in case there's extra time
 
 ### TASKS TO COMPLETE BEFORE NEXT SNAPSHOT (5/6/22)
-* + Pagination, - Connectability with user lists; new method must be created to link the pagination pages with ListMaker
+* \+ Pagination, - Connectability with user lists; new method must be created to link the pagination pages with ListMaker
 * Connect Howler/sound player to list
 * Research Cloud Firestore in case there is time for 'Search'
 * Presentation and Poster!
