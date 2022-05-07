@@ -1,9 +1,9 @@
 # PLAN (ALL LISTED CRITERIA MET AS OF 5/6/2022 2:15 PM)
 ### Below is a list of ALL the formalities/functionalities that the website must properly execute. <be>
-### At the end of the HOME PAGE, MAKE LIST PAGE, and LOGIN FORM sections, a test plan is laid out to stress test functionalities.
+### At the end of all sections, a test plan is laid out to stress test functionalities.
 
 # WEBSITE BASICS
-### Test all links: 
+### TEST ALL LINKS: 
 - [X] https://kb-part-picker.web.app/
 - [X] https://kb-part-picker.web.app/list-maker/makelist
   - Below can only be accessed from makelist page
@@ -14,7 +14,7 @@
   - [X] https://kb-part-picker.web.app/plate/
   - [X] https://kb-part-picker.web.app/stabilizers/
 - [X] https://kb-part-picker.web.app/login-form
-### Test all paths:
+### TEST ALL PATHS:
 - [X] HOME > SIGN UP > Sign up with e-mail and pass > HOME
 - [X] HOME > MAKE LIST > ADD KEYCAPS > ADD FIRST PRODUCT > SAVE LIST > GO HOME
 
