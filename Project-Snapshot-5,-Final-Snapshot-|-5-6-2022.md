@@ -1,6 +1,9 @@
 Website for <a href='https://kb-part-picker.web.app' target="_blank" rel="noopener noreferrer">KBPartPicker</a>.
 ### TASKS COMPLETED
 * Database entries for Keycaps, Housing, and Switches have been updated with their respective types
+Complete Database
+![image](https://user-images.githubusercontent.com/56526712/167239066-b6e46032-eb83-48cb-b0dc-a88c4699bfc9.png)
+
 * New database tables have been created and filled: Plate and Stabilizers
   * Even MORE data has been scraped to both update the entries and create these two tables
     * WebScraper.mjs updated with XPaths needed
