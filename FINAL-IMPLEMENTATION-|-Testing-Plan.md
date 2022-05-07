@@ -17,6 +17,14 @@
 - [X] User can select list and have changes reflected in text below dropdown box
 - [X] Sound changes upon list selection
 
+### TEST LIST -> SOUND COMBINATIONS
+- [X] Empty list, no products to change sound (default is tactile switch, no modifiers)
+  - [X] Tactile Switch + Plastic Housing + no plate
+  - [X] Tactile Switch + Aluminum Housing + no plate
+- [X] Linear Switch, no modifiers (to test if switch change is detected, establish baseline for tests below)
+  - [X] Linear Switch + Aluminum Housing + no plate (defaults to polycarbonate sound)
+  - [X] Linear Switch + Aluminum Housing + Brass Plate (to detect if plate change can be heard)
+
 # MAKE LIST PAGE _https://kb-part-picker.web.app/list-maker/makelist_
 - [X] User can click Add button
 - [X] Clicking add button takes user to appropriate page
@@ -27,11 +35,10 @@
   - [X] Plate > Add => Go to https://kb-part-picker.web.app/plate/
   - [X] Stabilizers > Add => Go to https://kb-part-picker.web.app/stabilizers/
 - [X] Clicking add on any product takes user back to https://kb-part-picker.web.app/list-maker/makelist
-  - [X] Upon return, site displays user's selection in appropriate field
-    - [X] Keycaps Product > Add => Product is displayed in Keycaps row
-    - [X] Housing Product  > Add => Product is displayed in Housing row
-    - [X] Switches Product  > Add => Product is displayed in Switches row
-    - [X] PCB Product > Add => Product is displayed in PCB row
-    - [X] Plate Product  > Add => Product is displayed in Plate row
-    - [X] Stabilizers Product  > Add => Product is displayed in Stabilizers row
+  - [X] Upon return, site displays user's selection in appropriate field (Keycaps Product > Add => Product is displayed in Keycaps row, etc.)
+- [X] Clicking on X on right side of product price will remove the item from the list (Keycaps Row > X => Product reverts to Add button, etc.)
+- [X] User can type in input field to name the list
+- [X] User can click Make List button
+  - [X] Upon click, the list is saved
+    - [X] Dropdown on ListMaker and home page both reflect the new list created
 
