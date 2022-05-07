@@ -1,3 +1,6 @@
+# PLAN
+### Below is a list of all the functionalities that the website must properly execute. <br>
+
 # WEBSITE BASICS
 ### Test all paths:
 - [X] HOME > SIGN UP > Sign up with e-mail and pass > HOME
@@ -17,7 +20,7 @@
 - [X] User can select list and have changes reflected in text below dropdown box
 - [X] Sound changes upon list selection
 
-### TEST LIST -> SOUND COMBINATIONS
+### TEST LISTS FOR SOUND COMBINATIONS
 - [X] Empty list, no products to change sound (default is tactile switch, no modifiers)
   - [X] Tactile Switch + Plastic Housing + no plate
   - [X] Tactile Switch + Aluminum Housing + no plate
@@ -38,7 +41,27 @@
   - [X] Upon return, site displays user's selection in appropriate field (Keycaps Product > Add => Product is displayed in Keycaps row, etc.)
 - [X] Clicking on X on right side of product price will remove the item from the list (Keycaps Row > X => Product reverts to Add button, etc.)
 - [X] User can type in input field to name the list
-- [X] User can click Make List button
-  - [X] Upon click, the list is saved
-    - [X] Dropdown on ListMaker and home page both reflect the new list created
+- [X] User interaction with Make List button
+  - [X] User has created an account, is logged in
+    - [X] Upon click, the list is saved
+      - [X] Dropdown on ListMaker and home page both reflect the new list created
+  - [X] User has not created an account OR is not logged in
+    - [X] Upon click, nothing happens
+- [X] User can pick a list they have created
+  - [X] Table rows are filled with information about list (Keycaps Row -> Keycaps saved to specified list, etc.)
+  - [X] Make List button becomes Edit List button
+    - [X] Upon clicking, user can create a new list based on this list's rows, can proceed with adding or deleting rows as usual
+  - [X] Delete List button appears next to Edit List button
+    - [X] User can delete list, must no longer appear in any dropdowns
+### LOGIN FORM _https://kb-part-picker.web.app/login-form_
+- [X] User can type in email and password field
+- [X] User can click Sign Up button, account is created, user is automatically logged in
+  - [X] If e-mail is not in "_@_._" format, error is given
+  - [X] If password is < 6 characters, error is given
+- [X] User can click "or sign in here"
+  - [X] This text is changed to "or sign up here"
+  - [X] Button text is changed to "Sign In"
+    - [X] No fields are changed, if user clicks "Sign In", if user account exists the user is logged in otherwise error is given
+- [X] For either Sign In or Sign Up, if field is empty, user will be given an error
+- [X] For ALL ERRORS, Sign In/Sign Up must not go through, no fields will be changed, user stays on that page until fields are properly filled
 
