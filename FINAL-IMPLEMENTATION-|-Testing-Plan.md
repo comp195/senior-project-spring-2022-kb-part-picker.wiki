@@ -1,4 +1,5 @@
 # PLAN
+## ALL CRITERIA MET AS OF 5/6/2022 2:15 PM
 ### Below is a list of ALL the formalities/functionalities that the website must properly execute. <br>
 
 # WEBSITE BASICS
