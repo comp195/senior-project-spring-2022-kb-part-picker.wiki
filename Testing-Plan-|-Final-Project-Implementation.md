@@ -46,7 +46,9 @@
 
 ### RESULTS
 - All lists created, all lists available in dropdowns in ListMaker and home page
-- When each list is selected on home page, typing sound change is reflected in text on bottom of screen and through sound that is played during TypingTest
+- When each list is selected on home page, typing sound change is reflected in text on bottom of screen and through sound that is played during TypingTest <br/>
+![image](https://user-images.githubusercontent.com/56526712/167240803-100d9656-c204-4087-9f7f-a861db754208.png)
+
 
 # MAKE LIST PAGE _https://kb-part-picker.web.app/list-maker/makelist_
 - [X] User can click Add button
@@ -90,6 +92,14 @@ User: skipquip
 
 ### RESULTS
 - All lists created, all can be seen in dropdowns on ListMaker and home page
+- rcpquebral Lists: <br/>
+
+![image](https://user-images.githubusercontent.com/56526712/167240664-045f974a-558b-4a63-a322-90faf3cf570d.png)
+
+- skipquip Lists: <br/>
+
+![image](https://user-images.githubusercontent.com/56526712/167240699-0e724b58-91d2-41f6-91a7-c2f1cd2b5c9d.png)
+
 - Lists of other users cannot be seen
   - Ex. when logging into skipquip user, only TEST_LIST can be seen in dropdowns
 - All tests can be edited, delete buttons per product row works and changes are reflected when saving to new list
@@ -108,4 +118,6 @@ User: skipquip
 - [X] Once user successfully logs in, button changes to "LOG OUT" and no fields are present. Clicking log out will bring user back to original Sign up form
 ## TEST USERS TO CREATE
 - [X] Users 'rcpquebral' and 'skipquip' created, multiple other users have been created and can be logged in to
+![image](https://user-images.githubusercontent.com/56526712/167240717-cf989e8c-a13d-44f7-a560-9a2506047bd0.png)
+![image](https://user-images.githubusercontent.com/56526712/167240733-99a92155-abf0-4761-8fce-7d8fea0c097b.png)
 
