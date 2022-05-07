@@ -1,7 +1,18 @@
 # PLAN
-### Below is a list of all the functionalities that the website must properly execute. <br>
+### Below is a list of ALL the formalities/functionalities that the website must properly execute. <br>
 
 # WEBSITE BASICS
+### Test all links: 
+- [X] https://kb-part-picker.web.app/
+- [X] https://kb-part-picker.web.app/list-maker/makelist
+  - Below can only be accessed from makelist page
+  - [X] https://kb-part-picker.web.app/keycaps/
+  - [X] https://kb-part-picker.web.app/housing/
+  - [X] https://kb-part-picker.web.app/switches/
+  - [X] https://kb-part-picker.web.app/pcb/
+  - [X] https://kb-part-picker.web.app/plate/
+  - [X] https://kb-part-picker.web.app/stabilizers/
+- [X] https://kb-part-picker.web.app/login-form
 ### Test all paths:
 - [X] HOME > SIGN UP > Sign up with e-mail and pass > HOME
 - [X] HOME > MAKE LIST > ADD KEYCAPS > ADD FIRST PRODUCT > SAVE LIST > GO HOME
@@ -56,7 +67,7 @@
 ### LOGIN FORM _https://kb-part-picker.web.app/login-form_
 - [X] User can type in email and password field
 - [X] User can click Sign Up button, account is created, user is automatically logged in
-  - [X] If e-mail is not in "_@_._" format, error is given
+  - [X] If e-mail is not in "email@web.site" format, error is given
   - [X] If password is < 6 characters, error is given
 - [X] User can click "or sign in here"
   - [X] This text is changed to "or sign up here"
