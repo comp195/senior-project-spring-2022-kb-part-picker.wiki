@@ -78,7 +78,7 @@ User: skipquip
 - This is to test that no list created on one user can be seen on another user's webpage
 - [X] Name: TEST_LIST, Keycaps: CHERRY MILKSHAKE™
 - [X] Check dropdown, can only see TEST_LIST
-### LOGIN FORM _https://kb-part-picker.web.app/login-form_
+## LOGIN FORM _https://kb-part-picker.web.app/login-form_
 - [X] User can type in email and password field
 - [X] User can click Sign Up button, account is created, user is automatically logged in
   - [X] If e-mail is not in "email@web.site" format, error is given
