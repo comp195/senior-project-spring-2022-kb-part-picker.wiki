@@ -1,5 +1,6 @@
 # PLAN (ALL LISTED CRITERIA MET AS OF 5/6/2022 2:15 PM)
-### Below is a list of ALL the formalities/functionalities that the website must properly execute. <br>
+### Below is a list of ALL the formalities/functionalities that the website must properly execute. <be>
+### At the end of the HOME PAGE, MAKE LIST PAGE, and LOGIN FORM sections, a test plan is laid out to stress test functionalities.
 
 # WEBSITE BASICS
 ### Test all links: 
@@ -64,6 +65,19 @@
     - [X] Upon clicking, user can create a new list based on this list's rows, can proceed with adding or deleting rows as usual
   - [X] Delete List button appears next to Edit List button
     - [X] User can delete list, must no longer appear in any dropdowns
+### TEST LISTS TO CREATE
+User: rcpquebral
+- [X] Name: KEYCAP_ONLY, Keycaps: ALUVIA KEYCAPS
+- [X] Name: HOUSING_KEYCAP, Housing: Bakeneko60, Keycaps: CHERRY BLOSSOM
+- [X] Name: HOUSING_ONLY_KEYCAP_DELETED, Housing: Bakaneko60
+  - This test is to ensure that the 'X' button works on each product row
+- [X] Name: ALL_SELECTED, Keycaps: CHERRY CHARCOAL, Housing: Meletrix Zoom65, Switches: Cherry Blossom Linear Switch, PCB: NK65™ PCB, Plate: Brutal60 Plates, Stabilizers: Cherry Clip-in Stabilizers
+  - This tests that all rows are functioning <br/>
+
+User: skipquip
+- This is to test that no list created on one user can be seen on another user's webpage
+- [X] Name: TEST_LIST, Keycaps: CHERRY MILKSHAKE™
+- [X] Check dropdown, can only see TEST_LIST
 ### LOGIN FORM _https://kb-part-picker.web.app/login-form_
 - [X] User can type in email and password field
 - [X] User can click Sign Up button, account is created, user is automatically logged in
@@ -75,4 +89,6 @@
     - [X] No fields are changed, if user clicks "Sign In", if user account exists the user is logged in otherwise error is given
 - [X] For either Sign In or Sign Up, if field is empty, user will be given an error
 - [X] For ALL ERRORS, Sign In/Sign Up must not go through, no fields will be changed, user stays on that page until fields are properly filled
+## TEST USERS TO CREATE
+- [X] Users 'rcpquebral' and 'skipquip' created, multiple other users have been created and can be logged in to
 
