@@ -14,6 +14,7 @@ Website for <a href='https://kb-part-picker.web.app' target="_blank" rel="noopen
     * Housing materials: Plastic, Aluminum
     * Plate materials: Brass, Polycarbonate
   * Additional functionality: Shift and Space will produce different sounds from all other keys
+    * 60+ sound files added to help facilitate this change
 * Delete and Edit now work properly for all lists
 * ListMaker-related pages (ListMaker, all pagination pages) now give users a prompt before they leave
   * This is to let users know that upon leaving the page, NO DATA will be saved
