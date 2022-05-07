@@ -3,7 +3,7 @@
 ### At the end of all sections, a test plan is laid out to stress test functionalities.
 
 # WEBSITE BASICS
-### TEST ALL LINKS: 
+### TEST ALL LINKS
 - [X] https://kb-part-picker.web.app/
 - [X] https://kb-part-picker.web.app/list-maker/makelist
   - Below can only be accessed from makelist page
@@ -14,7 +14,7 @@
   - [X] https://kb-part-picker.web.app/plate/
   - [X] https://kb-part-picker.web.app/stabilizers/
 - [X] https://kb-part-picker.web.app/login-form
-### TEST ALL PATHS:
+### TEST ALL PATHS
 - [X] HOME > SIGN UP > Sign up with e-mail and pass > HOME
 - [X] HOME > MAKE LIST > ADD KEYCAPS > ADD FIRST PRODUCT > SAVE LIST > GO HOME
 
