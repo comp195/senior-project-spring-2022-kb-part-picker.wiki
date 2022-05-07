@@ -22,6 +22,7 @@ Website for <a href='https://kb-part-picker.web.app' target="_blank" rel="noopen
 ### KNOWN ISSUES
 * ListMaker page can be slow
   * Quickly adding two products in a row can trigger the "Unsaved Progress" prompt because it believes that an editable list hasn't been selected yet. User must wait a couple of seconds to add another product to avoid this issue.
+* Input for list name resets whenever user leaves to the pagination pages
 
  
 ### TASKS DROPPED
