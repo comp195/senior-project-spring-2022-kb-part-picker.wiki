@@ -16,7 +16,7 @@ Website for <a href='https://kb-part-picker.web.app' target="_blank" rel="noopen
   * This is to let users know that upon leaving the page, NO DATA will be saved
 * Poster and Presentation are done! Semester over?
  
-### ALL TASKS DROPPED
+### TASKS DROPPED
 * No Firestore implementation, no search functionality
 * Keyboard does not change color upon list change
 * Total price and compatibility are not calculated 
