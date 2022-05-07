@@ -118,6 +118,6 @@ User: skipquip
 - [X] Once user successfully logs in, button changes to "LOG OUT" and no fields are present. Clicking log out will bring user back to original Sign up form
 ## TEST USERS TO CREATE
 - [X] Users 'rcpquebral' and 'skipquip' created, multiple other users have been created and can be logged in to
-![image](https://user-images.githubusercontent.com/56526712/167240717-cf989e8c-a13d-44f7-a560-9a2506047bd0.png)
 ![image](https://user-images.githubusercontent.com/56526712/167240733-99a92155-abf0-4761-8fce-7d8fea0c097b.png)
+![image](https://user-images.githubusercontent.com/56526712/167240717-cf989e8c-a13d-44f7-a560-9a2506047bd0.png)
 
