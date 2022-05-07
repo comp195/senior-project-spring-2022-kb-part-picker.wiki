@@ -89,6 +89,6 @@ User: skipquip
     - [X] No fields are changed, if user clicks "Sign In", if user account exists the user is logged in otherwise error is given
 - [X] For either Sign In or Sign Up, if field is empty, user will be given an error
 - [X] For ALL ERRORS, Sign In/Sign Up must not go through, no fields will be changed, user stays on that page until fields are properly filled
-## TEST USERS TO CREATE
+### TEST USERS TO CREATE
 - [X] Users 'rcpquebral' and 'skipquip' created, multiple other users have been created and can be logged in to
 
