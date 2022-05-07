@@ -1,6 +1,7 @@
 # PLAN (ALL LISTED CRITERIA MET AS OF 5/6/2022 2:15 PM)
 ### Below is a list of ALL the formalities/functionalities that the website must properly execute. <be>
-### At the end of all sections, a test plan is laid out to stress test functionalities.
+### At the end of all sections, a test plan is laid out to stress test functionalities specific to that section.
+- Results are described below each test plan section.
 
 # WEBSITE BASICS
 ### TEST ALL LINKS
@@ -18,6 +19,9 @@
 - [X] HOME > SIGN UP > Sign up with e-mail and pass > HOME
 - [X] HOME > MAKE LIST > ADD KEYCAPS > ADD FIRST PRODUCT > SAVE LIST > GO HOME
 
+### RESULTS
+- All links work, all paths work, entire website is available to user
+
 # HOME PAGE _https://kb-part-picker.web.app/_
 ### Typing Test
 - [X] User can type in TypeTest input box
@@ -32,13 +36,17 @@
 - [X] User can select list and have changes reflected in text below dropdown box
 - [X] Sound changes upon list selection
 
-### TEST LISTS FOR SOUND COMBINATIONS
+## TEST LISTS FOR SOUND COMBINATIONS
 - [X] Empty list, no products to change sound (default is tactile switch, no modifiers)
   - [X] Tactile Switch + Plastic Housing + no plate
   - [X] Tactile Switch + Aluminum Housing + no plate
 - [X] Linear Switch, no modifiers (to test if switch change is detected, establish baseline for tests below)
   - [X] Linear Switch + Aluminum Housing + no plate (defaults to polycarbonate sound)
   - [X] Linear Switch + Aluminum Housing + Brass Plate (to detect if plate change can be heard)
+
+### RESULTS
+- All lists created, all lists available in dropdowns in ListMaker and home page
+- When each list is selected on home page, typing sound change is reflected in text on bottom of screen and through sound that is played during TypingTest
 
 # MAKE LIST PAGE _https://kb-part-picker.web.app/list-maker/makelist_
 - [X] User can click Add button
@@ -65,7 +73,8 @@
     - [X] Upon clicking, user can create a new list based on this list's rows, can proceed with adding or deleting rows as usual
   - [X] Delete List button appears next to Edit List button
     - [X] User can delete list, must no longer appear in any dropdowns
-### TEST LISTS TO CREATE
+
+## TEST LISTS TO CREATE
 User: rcpquebral
 - [X] Name: KEYCAP_ONLY, Keycaps: ALUVIA KEYCAPS
 - [X] Name: HOUSING_KEYCAP, Housing: Bakeneko60, Keycaps: CHERRY BLOSSOM
@@ -78,6 +87,13 @@ User: skipquip
 - This is to test that no list created on one user can be seen on another user's webpage
 - [X] Name: TEST_LIST, Keycaps: CHERRY MILKSHAKE™
 - [X] Check dropdown, can only see TEST_LIST
+
+### RESULTS
+- All lists created, all can be seen in dropdowns on ListMaker and home page
+- Lists of other users cannot be seen
+  - Ex. when logging into skipquip user, only TEST_LIST can be seen in dropdowns
+- All tests can be edited, delete buttons per product row works and changes are reflected when saving to new list
+
 # LOGIN FORM _https://kb-part-picker.web.app/login-form_
 - [X] User can type in email and password field
 - [X] User can click Sign Up button, account is created, user is automatically logged in
@@ -90,6 +106,6 @@ User: skipquip
 - [X] For either Sign In or Sign Up, if field is empty, user will be given an error
 - [X] For ALL ERRORS, Sign In/Sign Up must not go through, no fields will be changed, user stays on that page until fields are properly filled
 - [X] Once user successfully logs in, button changes to "LOG OUT" and no fields are present. Clicking log out will bring user back to original Sign up form
-### TEST USERS TO CREATE
+## TEST USERS TO CREATE
 - [X] Users 'rcpquebral' and 'skipquip' created, multiple other users have been created and can be logged in to
 
