@@ -18,6 +18,11 @@ Website for <a href='https://kb-part-picker.web.app' target="_blank" rel="noopen
 * ListMaker-related pages (ListMaker, all pagination pages) now give users a prompt before they leave
   * This is to let users know that upon leaving the page, NO DATA will be saved
 * Poster and Presentation are done! Semester over?
+
+### KNOWN ISSUES
+* ListMaker page can be slow
+  * Quickly adding two products in a row can trigger the "Unsaved Progress" prompt because it believes that an editable list hasn't been selected yet. User must wait a couple of seconds to add another product to avoid this issue.
+
  
 ### TASKS DROPPED
 * No Firestore implementation, no search functionality
